@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/topbanner/rocket_propellent.gif",
-    "title": "Measurement Systems and Fabrication of Test Rigs & Electromechanical Systems",
-    "description": "We design and build intelligent measurement systems and custom test rigs that enable real-time insights into critical components, processes, and experimental setups — where accuracy, repeatability, and robustness are essential.",
-    "alt": "Precision measurement test rig with electromechanical components"
-  },
-  {
     "url": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/topbanner/hero-ew.webm",
     "title": "Electronic Support and RF Intelligence",
     "description": "AI-based analysis of intercepted radar signals to detect, classify and locate emitters.",
@@ -30,5 +24,11 @@
     "title": "Situational Awareness and Command Control Systems",
     "description": "Real-time sensor data integration directly within the user interface, enabling real-time monitoring, data visualization, and interaction",
     "alt": "Command control interface showing situational awareness software"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/topbanner/rocket_propellent.gif",
+    "title": "Measurement Systems and Fabrication of Test Rigs & Electromechanical Systems",
+    "description": "We design and build intelligent measurement systems and custom test rigs that enable real-time insights into critical components, processes, and experimental setups — where accuracy, repeatability, and robustness are essential.",
+    "alt": "Precision measurement test rig with electromechanical components"
   }
 ]
