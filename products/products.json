@@ -6,10 +6,56 @@
       "screenshots": ["https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack3.jpg", "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack2.jpg", "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack1.jpg", "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack4.jpg"]
     },
     "background": "https://raw.githubusercontent.com/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI/refs/heads/main/background/weartrak_background.webm",
-    "heading": "Wear Trak", 
+    "heading": "WearTrak", 
     "subheading": "Dive into Safety, Not the Sea",
     "description":
       "Transforming marine maintenance with virtual sensors for hassle-free monitoring of outboard shaft marine bearings and enhanced crew protection.",
+    "page": {
+      "tagline": "Dive into safety, not the sea.",
+      "summary": "Measures wear on outboard shaft bearings from inside the ship, so no diver has to go down with a gauge.",
+      "highlights": [
+        {
+          "value": "12 mm",
+          "label": "Wear measured, up to"
+        },
+        {
+          "value": "24-bit",
+          "label": "ADC resolution"
+        },
+        {
+          "value": "102.4 kS/s",
+          "label": "Sampling per channel"
+        },
+        {
+          "value": "MIL-STD-461",
+          "label": "E/F and JS 5555 compliant parts"
+        }
+      ],
+      "story": [
+        {
+          "title": "The problem",
+          "text": "Corrosion wears marine bearings unpredictably. Checking it has meant divers measuring by hand with a poker gauge, and sensors can't practically sit on submerged outboard bearings.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack3.jpg",
+          "alt": "Diver measuring shaft bearing wear underwater"
+        },
+        {
+          "title": "How WearTrak solves it",
+          "text": "Virtual sensors sit safely inside the hull and track bearing wear from a distance. Ships stay ready, critical parts last longer and divers stay out of the water.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrackmain.jpg",
+          "alt": "WearTrak electronics installed beside the shaft inside the ship"
+        }
+      ],
+      "features": [
+        "Virtual sensor technology: nothing mounted on the submerged bearing",
+        "Sensors installed safely inside the ship",
+        "Wear for each bearing shown on one screen",
+        "Marine and military grade components"
+      ],
+      "screen": {
+        "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/weartrack1.jpg",
+        "alt": "WearTrak software showing wear for four bearings"
+      }
+    },
     "learnMoreLink": "#/product/1",
     "details": [
       {
@@ -116,10 +162,56 @@
     },
     "background": "https://raw.githubusercontent.com/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI/refs/heads/main/background/aibat_background.webm",
 
-    "heading": "AI -BAT",
+    "heading": "AI-BAT",
     "subheading": "Transforming Sonar for Enhanced Situational Awareness",
     "description":
       "Harness the power of AI-driven adaptive noise cancellation to enhance underwater operations, improve threat detection, and ensure unmatched situational awareness—no matter the conditions",
+    "page": {
+      "tagline": "Transforming sonar for enhanced situational awareness.",
+      "summary": "AI-based adaptive noise cancellation for autonomous underwater vehicles and ship-borne sonar.",
+      "highlights": [
+        {
+          "value": "Online",
+          "label": "Real-time analysis and decision support"
+        },
+        {
+          "value": "Offline",
+          "label": "Batch processing of recorded data"
+        },
+        {
+          "value": "Unattended",
+          "label": "Runs without an operator"
+        },
+        {
+          "value": "AUV and ship",
+          "label": "Autonomous vehicles and ship-borne sonar"
+        }
+      ],
+      "story": [
+        {
+          "title": "The problem",
+          "text": "Ambient, self-generated and platform noise hide what sonar is listening for, and temperature, salinity and traffic density keep changing the conditions.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/aibat5.jpg",
+          "alt": "Submarine with sources of self-generated noise"
+        },
+        {
+          "title": "How AI-BAT solves it",
+          "text": "AI removes the noise automatically, from low to high SNR, then classifies targets and analyses threats in real time.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/aibat1.jpg",
+          "alt": "AI-BAT time-frequency analysis screen"
+        }
+      ],
+      "features": [
+        "Automated denoising, from low to high SNR",
+        "Target classification",
+        "Smart analysis of targets and threats",
+        "Clear visualisation for the operator"
+      ],
+      "screen": {
+        "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/aibat4.jpg",
+        "alt": "AI-BAT target classification screen"
+      }
+    },
     "learnMoreLink": "#/product/2",
     "details": [
       {
@@ -207,6 +299,52 @@
     "subheading": "Acquire Anywhere Transmit Everywhere",
     "description":
       "An Advanced Underwater Acoustic Monitoring System for Research and Defense",
+    "page": {
+      "tagline": "Acquire anywhere, transmit everywhere.",
+      "summary": "An underwater acoustic monitoring payload for research and defence, with satellite data transmission.",
+      "highlights": [
+        {
+          "value": "Satellite",
+          "label": "Data link from anywhere on Earth"
+        },
+        {
+          "value": "DIFAR",
+          "label": "Direction of arrival estimation"
+        },
+        {
+          "value": "Real time",
+          "label": "Underwater target monitoring"
+        },
+        {
+          "value": "Sonobuoys",
+          "label": "and underwater gliders"
+        }
+      ],
+      "story": [
+        {
+          "title": "What it is",
+          "text": "One electronic payload that brings together a hydrophone array, a high-speed data acquisition board and a compact edge computer running the processing.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/topbanner/underwater-hero.jpg",
+          "alt": "Indisonic Pro GT 200 buoy at sea"
+        },
+        {
+          "title": "What sets it apart",
+          "text": "Satellite-based transmission sends results from anywhere on Earth, for scientific research and surveillance alike.",
+          "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/indisonic5.jpg",
+          "alt": "Buoy sending data by satellite to a ship"
+        }
+      ],
+      "features": [
+        "Real-time monitoring of underwater targets",
+        "Doppler compensation",
+        "Signal denoising and target classification",
+        "Keeps the signals of interest for long-duration recording"
+      ],
+      "screen": {
+        "img": "https://cdn.jsdelivr.net/gh/thakaresahil-guardinger/hi2eDNjqzLY9y_n_K_agWuVX8vJPK-8lWsdanxvrgqI@refs/heads/main/products/indisonic_main.jpg",
+        "alt": "Indisonic Pro GT 200 dashboard"
+      }
+    },
     "learnMoreLink": "#/product/3",
     "details": [
       {
